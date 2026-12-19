@@ -1,4 +1,4 @@
-![Jiahao Zhang — pixel art of a cat under a moonlit sky](./night.svg)
+![Jiahao Zhang — pixel art of a cat under a moonlit sky](./night.svg?v=2)
 
 I'm an undergraduate at Zhengzhou University of Aeronautics. I work on ML systems, especially ways to make language models run faster and use less memory.
 
