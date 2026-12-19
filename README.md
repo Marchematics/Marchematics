@@ -1,4 +1,4 @@
-![Jiahao Zhang — pixel art of a cat under a moonlit sky](./moonflight.svg)
+![Jiahao Zhang — the Little Prince, his rose and the fox under a starry sky](./little-prince.png)
 
 I'm an undergraduate at Zhengzhou University of Aeronautics. I work on ML systems, especially ways to make language models run faster and use less memory.
 
